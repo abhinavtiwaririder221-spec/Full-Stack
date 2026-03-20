@@ -1,0 +1,51 @@
+body{
+    background: #87c183;
+    font-family: 'Courier New', Courier, monospace, sans-serif;
+    margin: 40px;
+
+}
+h1{
+    color: #1b5122;
+    text-align: center;
+}
+
+h2{
+    color: #1b5122;
+    margin-top: 30px;
+}
+
+p{
+    color: #1b5122;
+    margin-top: 20px;
+}
+h3{
+    color: #1b5122;
+    margin-top: 20px;
+}
+.card{
+    background: rgb(36, 101, 35);
+    padding: 20px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+    padding: 20px;
+    width: 350px;
+    border-radius: 8px;
+}
+
+input{
+    width: 70%;
+    padding: 8px;
+    margin-top: 10px;
+    border: 1px solid #2a3b1e;
+}
+
+button{
+    padding: 8px 12px;
+    background: #a1eb84;
+    color: rgb(9, 9, 9);
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+button:hover{
+    background: #224727;
+}
